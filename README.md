@@ -16,7 +16,7 @@
 
 ## ⚡ About Me
 
-I'm an AI Solutions Architect, community leader, and former DevOps Group Tech Lead (**"Mr. Migration"**). I design AI platforms that are reliable, measurable, and seamlessly integrated with CI/CD and cloud — not bolted-on demos.
+I'm a Principal AI Architect, community leader, and former DevOps Group Tech Lead (**"Mr. Migration"**). I design AI platforms that are reliable, measurable, and seamlessly integrated with CI/CD and cloud — not bolted-on demos.
 
 A former judoka, I bring the same principles to transformation: **leverage over force, balance speed with control, win through timing.**
 
