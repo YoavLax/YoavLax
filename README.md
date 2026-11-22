@@ -10,7 +10,7 @@
 
 # 👋 Hey, I'm Yoav Lax
 
-### 🧠 AI Solutions Architect @ Varonis | AI Transformation Leader | Mr. Migration | Speaker
+### 🧠 Principal AI Architect @ Varonis | Agentic Engineering | AI Transformation Leader | Mr. Migration | Speaker
 
 > I design AI platforms teams actually trust — reliable, measurable, and built into the way you already ship.
 
