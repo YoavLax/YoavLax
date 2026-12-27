@@ -56,7 +56,7 @@ A former judoka, I bring the same principles to transformation: **leverage over 
 
 ## 🌟 Open Source Contributions
 
-- **[codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)**: co-authored hybrid BM25 + vector ranking for semantic search ([proposal and results](https://github.com/DeusData/codebase-memory-mcp/pull/2783))
+- **[codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)**: co-authored hybrid BM25 + vector ranking for semantic search ([proposal and results](https://github.com/DeusData/codebase-memory-mcp/pull/2783)), merged in [#3572](https://github.com/DeusData/codebase-memory-mcp/pull/3572), [#3579](https://github.com/DeusData/codebase-memory-mcp/pull/3579) and [#3581](https://github.com/DeusData/codebase-memory-mcp/pull/3581)
 
 ## 📊 GitHub Stats
 
