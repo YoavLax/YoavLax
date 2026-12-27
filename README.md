@@ -54,6 +54,10 @@ A former judoka, I bring the same principles to transformation: **leverage over 
 - 🥋 A judoka's discipline — leverage over force, timing over speed
 - 🌍 Building community around Azure DevOps and AI transformation in Israel
 
+## 🌟 Open Source Contributions
+
+- **[codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)**: co-authored hybrid BM25 + vector ranking for semantic search ([proposal and results](https://github.com/DeusData/codebase-memory-mcp/pull/2783))
+
 ## 📊 GitHub Stats
 
 ![Yoav's GitHub stats](https://github-readme-stats-two-sooty.vercel.app/api?username=YoavLax&show_icons=true&theme=tokyonight&hide_border=true)
